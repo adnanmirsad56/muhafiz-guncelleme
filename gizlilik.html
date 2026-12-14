@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhafız – Gizlilik Politikası</title>
+<style>
+  :root { --bg:#f5f8f7; --fg:#17201e; --muted:#52605c; --card:#fff; --line:#dde6e3; --accent:#00695c; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e1513; --fg:#dde4e1; --muted:#a3b0ac; --card:#18201e; --line:#2a3532; --accent:#82d5c8; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:1.6rem; margin:.2em 0; } h2 { font-size:1.15rem; margin:1.8em 0 .4em; color:var(--accent); }
+  .meta { color:var(--muted); font-size:.92rem; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:4px 18px; margin:14px 0; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; } td, th { text-align:left; vertical-align:top; padding:8px 6px; border-top:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; border-top:0; } a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:40px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Muhafız – Gizlilik Politikası</h1>
+<p class="meta">Son güncelleme: 14 Aralık 2026 · Uygulama: Muhafız (Google Play paket adı <code>com.adnanmirsad56.muhafiz</code>)</p>
+<p><a href="#en">English version below</a></p>
+
+<div class="card">
+<p><strong>Kısaca:</strong> Muhafız'ın hesabı, sunucusu, reklamı ve kullanım takibi (analiz) yoktur. Parolalarınız, kartlarınız, notlarınız ve
+diğer bilgileriniz yalnızca telefonunuzda saklanır. Geliştirici hiçbir kişisel verinizi almaz, görmez, satmaz ya da başkasıyla paylaşmaz.
+İnternet yalnızca aşağıda tek tek yazılı özellikler için kullanılır.</p>
+</div>
+
+<h2>1. Telefonunuzda saklanan bilgiler</h2>
+<ul>
+  <li><strong>Kasa:</strong> parolalar, kredi kartları, IBAN'lar ve "Bilgilerim" (ad, telefon, e-posta, adres). Android Keystore ile şifrelenir.</li>
+  <li><strong>Notlar ve hatırlatmalar</strong> ile ekleri (fotoğraf, dosya, konum, rehberden seçilen kişi).</li>
+  <li><strong>PIN'ler:</strong> kasa, uygulama kilidi ve not PIN'lerinin kendisi saklanmaz; yalnızca geri çevrilemeyen özeti saklanır.</li>
+  <li><strong>Davetsiz misafir fotoğrafları:</strong> yanlış PIN girildiğinde ön kamerayla çekilen fotoğraflar.</li>
+  <li><strong>Bildirim paneli:</strong> açtıysanız gelen bildirimlerin başlık ve metni (geçmiş). Telefondan çıkmaz.</li>
+  <li><strong>Zararlı site engeli kayıtları:</strong> engellenen / izin verilen adres adları ve hangi uygulamanın sorduğu. Telefondan çıkmaz.</li>
+  <li>Ayarlar. Uygulamayı kaldırdığınızda bunların hepsi silinir.</li>
+</ul>
+
+<h2>2. Okunan ama saklanmayan / gönderilmeyen bilgiler</h2>
+<ul>
+  <li><strong>Rehber, arama kaydı ve SMS:</strong> hızlı aramada kişileri ve son aramaları göstermek, SMS doğrulama kodunu doldurmak için telefonda okunur. Hiçbir yere gönderilmez.</li>
+  <li><strong>Yüklü uygulamalar ve kullanım bilgisi:</strong> uygulama kilidi, reklam / virüs gösteren uygulamayı bulma ve "Yer aç" için telefonda kullanılır. Gönderilmez.</li>
+  <li><strong>Dosyalar:</strong> "Yer aç" büyük ve çift dosyaları bulmak için telefonda tarar. Gönderilmez.</li>
+  <li><strong>Erişilebilirlik hizmeti</strong> (isteğe bağlı): yalnız kilit ekranında hızlı arama simgesini göstermek ve sizin seçtiğiniz uygulamaların önbelleğini temizlemek için kullanılır. Ekrandaki başka hiçbir bilgiyi okumaz, saklamaz, göndermez.</li>
+  <li><strong>Otomatik doldurma:</strong> açtığınız uygulamanın / sitenin adı ve form alanlarının türü, doğru kaydı önermek için telefonda kullanılır.</li>
+</ul>
+
+<h2>3. İnternete giden bilgiler</h2>
+<table>
+<tr><th>Özellik</th><th>Ne gider, nereye</th></tr>
+<tr><td>Google Drive yedeği (isteğe bağlı)</td><td>Kasa, notlar, ekler ve ayarlar sizin Google hesabınızın Drive'ındaki gizli uygulama klasörüne. Bağlanırken Google hesabınızın e-postası uygulamada görünür. Geliştirici bu verilere erişemez.</td></tr>
+<tr><td>Harita ve adres arama</td><td>Haritada baktığınız bölge ve aradığınız adres metni OpenStreetMap'e (tile.openstreetmap.org, nominatim.openstreetmap.org).</td></tr>
+<tr><td>Zararlı site engeli</td><td>Engel listeleri GitHub ve abuse.ch'ten indirilir (kişisel veri gitmez). Engellenmeyen adres sorguları (DNS), telefonun yaptığı gibi seçtiğiniz DNS sunucusuna gider (varsayılan: telefonunuzun / operatörünüzün DNS'i). Trafiğiniz uzak bir sunucuya yönlendirilmez.</td></tr>
+<tr><td>Arama, WhatsApp, yol tarifi kısayolları</td><td>Sizin dokunduğunuz bağlantı ilgili uygulamada (tarayıcı, WhatsApp, Haritalar) açılır.</td></tr>
+</table>
+
+<h2>4. Paylaşım</h2>
+<p>Geliştirici kişisel verilerinizi toplamaz, satmaz, kiralamaz ve üçüncü kişilerle paylaşmaz. Reklam ve analiz aracı yoktur.</p>
+
+<h2>5. Güvenlik</h2>
+<p>Kasa verileri telefonun donanım destekli anahtar deposuyla (Android Keystore) şifrelenir. "Yedek oluştur" ile aldığınız ZIP dosyası
+şifresizdir; onu güvenli bir yerde saklayın.</p>
+
+<h2>6. Verilerinizi silme</h2>
+<ul>
+  <li>Uygulama içinde kayıtları tek tek silebilir ya da uygulamayı kaldırarak hepsini silebilirsiniz.</li>
+  <li>Drive yedeği: Google Drive › Ayarlar › Uygulamaları yönet › Muhafız › "Gizli uygulama verilerini sil".</li>
+</ul>
+
+<h2>7. Çocuklar</h2>
+<p>Muhafız 13 yaş altındaki çocuklara yönelik değildir.</p>
+
+<h2>8. Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse bu sayfa güncellenir ve üstteki tarih değişir. Sorularınız için: <a href="mailto:adnanmirsad56@gmail.com">adnanmirsad56@gmail.com</a></p>
+
+<hr>
+
+<h1 id="en">Muhafız – Privacy Policy</h1>
+<p class="meta">Last updated: 14 December 2026 · App: Muhafız (Google Play package <code>com.adnanmirsad56.muhafiz</code>)</p>
+
+<div class="card">
+<p><strong>In short:</strong> Muhafız has no account, no server, no ads and no usage tracking (analytics). Your passwords, cards, notes and other
+data are stored only on your phone. The developer does not receive, see, sell or share any of your personal data. The internet is used only
+for the features listed below.</p>
+</div>
+
+<h2>1. Stored on your phone</h2>
+<ul>
+  <li><strong>Vault:</strong> passwords, credit cards, IBANs and "My details" (name, phone, email, address), encrypted with Android Keystore.</li>
+  <li><strong>Notes and reminders</strong> and their attachments (photos, files, locations, contacts you pick).</li>
+  <li><strong>PINs</strong> are not stored, only a one-way hash.</li>
+  <li><strong>Intruder photos</strong> taken with the front camera after a wrong PIN.</li>
+  <li><strong>Notification panel</strong> (if enabled): titles and texts of incoming notifications. They never leave the phone.</li>
+  <li><strong>Harmful site blocker logs:</strong> blocked / allowed domain names and the asking app. They never leave the phone.</li>
+  <li>Settings. Everything is deleted when you uninstall the app.</li>
+</ul>
+
+<h2>2. Read but not stored or sent</h2>
+<ul>
+  <li><strong>Contacts, call log and SMS:</strong> read on the phone to show contacts and recent calls in quick search and to fill SMS verification codes. Never sent anywhere.</li>
+  <li><strong>Installed apps and usage stats:</strong> used on the phone for app lock, finding apps that show ads or viruses, and "Free up space". Not sent.</li>
+  <li><strong>Files:</strong> scanned on the phone by "Free up space" to find large and duplicate files. Not sent.</li>
+  <li><strong>Accessibility service</strong> (optional): used only to show the quick search icon above the lock screen and to clear the cache of apps you select. It does not read, store or send any other screen content.</li>
+  <li><strong>Autofill:</strong> the name of the app / site you open and the types of form fields are used on the phone to suggest the right entry.</li>
+</ul>
+
+<h2>3. Sent over the internet</h2>
+<table>
+<tr><th>Feature</th><th>What goes where</th></tr>
+<tr><td>Google Drive backup (optional)</td><td>Vault, notes, attachments and settings go to the hidden app folder in your own Google Drive. The developer cannot access them.</td></tr>
+<tr><td>Map and address search</td><td>The map area you view and the address you search go to OpenStreetMap.</td></tr>
+<tr><td>Harmful site blocker</td><td>Block lists are downloaded from GitHub and abuse.ch (no personal data). Non-blocked DNS queries go, as the phone would send them anyway, to the DNS server you choose (default: your phone's / carrier's DNS). Your traffic is not routed to any remote server.</td></tr>
+<tr><td>Search, WhatsApp, directions shortcuts</td><td>The link you tap opens in the relevant app (browser, WhatsApp, Maps).</td></tr>
+</table>
+
+<h2>4. Sharing</h2>
+<p>The developer does not collect, sell, rent or share your personal data. There are no advertising or analytics tools.</p>
+
+<h2>5. Security</h2>
+<p>Vault data is encrypted with the phone's hardware-backed key store (Android Keystore). A ZIP backup made with "Create backup" is not encrypted; keep it somewhere safe.</p>
+
+<h2>6. Deleting your data</h2>
+<ul>
+  <li>Delete entries in the app, or uninstall the app to delete everything.</li>
+  <li>Drive backup: Google Drive › Settings › Manage apps › Muhafız › "Delete hidden app data".</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>Muhafız is not directed at children under 13.</p>
+
+<h2>8. Changes and contact</h2>
+<p>If this policy changes, this page will be updated together with the date above. Contact: <a href="mailto:adnanmirsad56@gmail.com">adnanmirsad56@gmail.com</a></p>
+</main>
+</body>
+</html>
